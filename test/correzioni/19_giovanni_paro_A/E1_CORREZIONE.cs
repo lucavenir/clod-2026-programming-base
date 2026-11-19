@@ -16,7 +16,7 @@ public static class ConsegnaStudente
     {
         if (cpu < 0 || cpu > 100 || ram < 0 || ram > 100)
         {
-            return "INVALID DATA";
+            return "INVALID_DATA";
         }
         else if (temperature > 85 || (cpu > 90 && ram > 90))
         {
