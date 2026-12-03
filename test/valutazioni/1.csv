@@ -1,0 +1,30 @@
+#,Cognome Nome,Traccia,# test passati,"correttezza
+(18 punti)","qualità codice
+(12 punti)","malus nome funzione
+(-0.5 punti)","malus piccoli errori
+(-1 punto)","TOTALE ESERCIZIO 1
+(30 punti)",commento
+1,AKI KOMI SYLVAIN,A,0,"0,00",2,0,0,"2,00","Non compila: operatori, variabili e parentesi incoerenti. Si riconoscono i rami decisionali, ma i test non possono partire."
+2,BON DANIEL,B,7,"10,50",7,0,0,"17,50",I test rilevano prezzi errati oltre 50 GB e uno sconto dell’80% invece del 20%. Indentazione a cascata poco leggibile.
+3,CALÒ CAMILLA,C,7,"11,45",10,0,0,"21,45","Gli if successivi sovrascrivono le decisioni precedenti: falliscono le priorità tra SSH, HTTP e rete interna. Codice leggibile."
+4,CECHET DEVIS,D,9,"18,00",11,0,0,"29,00","Tutti i test passano. Rami chiari; dopo il caso comune, i controlli di non divisibilità sono ridondanti."
+5,CHAKICH MOHAMAD,E,8,"18,00",7,"-0,5",0,"24,50",Tutti i test passano dopo aver corretto ClassifyPingLatecy. Da sistemare indentazione e else; con istruzione vuota.
+6,CILUFFO ALEX,G,,"0,00",5,0,0,"5,00",Esame orale
+7,DE MARCHI NICOLA MARIO,A,19,"18,00",11,0,0,"29,00","Tutti i test passano, comprese priorità e soglie esatte. Flusso chiaro; spaziatura un po’ compatta."
+8,EPIE DIMITRI EWANG,B,4,"6,00",6,0,0,"12,00",Falliscono fasce e promozione: i cicli sommano un elemento di troppo e lo sconto lascia il 20% del prezzo. Rientri irregolari.
+9,FRANZONI GABRIELE,C,11,"18,00",11,0,0,"29,00","Tutti i test passano, comprese le regole sovrapposte. Ritorni chiari; i rientri potrebbero seguire meglio gli if."
+10,GRATTONI GABRIELE,D,9,"18,00",10,0,0,"28,00","Tutti i test passano. Rami comprensibili; else, parentesi e righe vuote possono essere ridotti."
+11,GRIZZO ROSSANA,E,8,"18,00",11,0,0,"29,00",Tutti i test passano. Classificazione chiara; indentazione e spaziatura da uniformare.
+12,LACCHIN FILIPPO,F,5,"6,43",4,0,-1,"9,43",Corretta solo l’assegnazione result /= 2. I test rilevano prezzi fissi invece del totale per utenti e sconto assente. Variabili inutilizzate e blocchi superflui.
+13,MANIAS LUCA,A,19,"18,00",11,0,0,"29,00",Tutti i test passano. Ritorni semplici; rientri e righe vuote migliorabili.
+14,MASTRO CLAUDIO,B,11,"16,50",7,0,0,"23,50","Fallisce il caso GB negativi con promozione: -1 viene scontato a -0,8. Gli altri test passano. Indentazione a cascata fuorviante."
+15,MEHNI NOUFAL,C,0,"0,00",1,0,0,"1,00","Non compila: inizializzazione e for incompleti, senza decisioni né return. Test non eseguiti."
+16,NARDER ALBERTO,D,0,"0,00",5,0,0,"5,00",Non compila: manca la funzione richiesta e il frammento scorre una lista vuota. Le condizioni sono riconoscibili; test non eseguiti.
+17,NERI LEONARDO,E,8,"18,00",11,0,0,"29,00",Tutti i test passano. Rami lineari; spaziatura non del tutto uniforme.
+18,NOGARÈ LEONARDO,F,14,"18,00",12,0,0,"30,00","Tutti i test passano, incluse tutte le fasce e gli sconti. Nomi chiari e commenti esplicativi."
+19,PARO GIOVANNI,A,19,"18,00",12,0,-2,"28,00",Tutti i test passano; ripristinato valore `_` che andava ad intaccare la correttezza del codice
+20,PINATO EDDY,B,0,"0,00",5,0,0,"5,00","Non compila: elseif e punti e virgola errati; stampi il prezzo senza restituirlo. Le fasce sono riconoscibili, ma manca il risultato."
+21,SANTONI CHIARA,C,7,"11,45",10,0,-1,"20,45",Ripristinate graffe e nome del parametro. Falliscono i quattro casi HTTP per REDIRECT_HHTPS scritto male; le altre regole passano. Stampe vuote inutili.
+22,SOLONYSHYN MAKSYM,D,9,"18,00",12,0,0,"30,00",Tutti i test passano. Rami compatti e priorità leggibili.
+23,SPINA MATTEO,E,8,"18,00",12,0,0,"30,00",Tutti i test passano. Switch leggibile e casi ordinati.
+24,TEGON MOIRA,F,14,"18,00",9,0,0,"27,00","Tutti i test passano. Codice leggibile, ma lo sconto è ripetuto in tre rami e i cicli possono essere sostituiti da formule."

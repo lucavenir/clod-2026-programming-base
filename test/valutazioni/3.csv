@@ -1,0 +1,30 @@
+#,Cognome Nome,Traccia,# test passati,"correttezza
+(23 punti)","qualità codice
+(12 punti)","malus nome funzione
+(-0.5 punti)","malus piccoli errori
+(-1 punto)","TOTALE ESERCIZIO 3
+(35 punti)",commento
+1,AKI KOMI SYLVAIN,A,0,"0,00",0,0,0,"0,00",Non compila: foreach e condizione incompleti; manca il conteggio. Test non eseguiti.
+2,BON DANIEL,B,8,"23,00",11,0,0,"34,00","Tutti i test passano, inclusi gruppi intercalati e duplicati. Procedimento semplice; Final potrebbe avere un nome più descrittivo."
+3,CALÒ CAMILLA,C,3,"8,63",10,0,-1,"17,63","Ho corretto solo il refuso statusCodes/statuscodes. Falliscono i conteggi ripetuti: = + 1 assegna sempre 1, non incrementa. Struttura ordinata."
+4,CECHET DEVIS,D,8,"23,00",11,0,0,"34,00","Tutti i test passano. La scansione funziona, ma puoi cercare direttamente la chiave nella mappa."
+5,CHAKICH MOHAMAD,E,0,"0,00",0,0,0,"0,00",Esercizio non consegnato.
+6,CILUFFO ALEX,G,0,"0,00",1,0,0,"1,00",Esame orale.
+7,DE MARCHI NICOLA MARIO,A,8,"23,00",12,0,0,"35,00",Tutti i test passano. Conteggio lineare e rami ben organizzati.
+8,EPIE DIMITRI EWANG,B,0,"0,00",3,0,0,"3,00",Non compila: tratti la lista users come una tupla e il dizionario non è inizializzato. Il raggruppamento non viene costruito.
+9,FRANZONI GABRIELE,C,0,"0,00",4,0,0,"4,00","Non compila: ContainsKey e Add sono usati in modo errato, anche su valori interi. L’idea del conteggio è riconoscibile."
+10,GRATTONI GABRIELE,D,8,"23,00",10,0,0,"33,00",Tutti i test passano. Accesso alla mappa sensato; gli if annidati senza graffe sono meno facili da leggere.
+11,GRIZZO ROSSANA,E,8,"23,00",12,0,0,"35,00","Tutti i test passano, inclusi duplicati e gruppi intercalati. Nomi chiari e rami ordinati."
+12,LACCHIN FILIPPO,F,0,"0,00",1,0,0,"1,00",Non compila: dichiarazione Dictionary incompleta e ciclo vuoto. Manca il conteggio; test non eseguiti.
+13,MANIAS LUCA,A,0,"0,00",0,0,0,"0,00","Solo la firma, senza corpo: non compila e i test non partono."
+14,MASTRO CLAUDIO,B,8,"23,00",12,0,0,"35,00","Tutti i test passano. Raggruppamento essenziale, con nomi chiari."
+15,MEHNI NOUFAL,C,0,"0,00",2,0,0,"2,00",Non compila: scomponi interi come tuple e usi variabili non definite. L’aggiornamento del conteggio è incompleto.
+16,NARDER ALBERTO,D,0,"0,00",0,0,0,"0,00",Solo una dichiarazione di mappa malformata: manca la funzione di verifica. Test non eseguiti.
+17,NERI LEONARDO,E,1,"2,88",11,0,0,"13,88","Passa solo la lista vuota: raggruppi per IP e salvi i Paesi, mentre è richiesto il contrario. Il ciclo è ordinato."
+18,NOGARÈ LEONARDO,F,8,"23,00",11,0,0,"34,00",Tutti i test passano. Conteggio chiaro; stampa e controllo iniziale sulla lista vuota sono superflui.
+19,PARO GIOVANNI,A,0,"0,00",6,0,0,"6,00","Non compila: Add è usato come indicizzazione e una stringa non ha item1. Rami leggibili, ma il conteggio non viene aggiornato."
+20,PINATO EDDY,B,0,"0,00",0,0,0,"0,00","Solo la firma, senza corpo: non compila e i test non partono."
+21,SANTONI CHIARA,C,0,"0,00",1,0,0,"1,00",Non compila: firma incoerente e ciclo vuoto. Manca il conteggio; test non eseguiti.
+22,SOLONYSHYN MAKSYM,D,8,"23,00",12,0,0,"35,00","Tutti i test passano. Controllo breve e chiaro, con verifica della chiave prima dell’accesso."
+23,SPINA MATTEO,E,8,"23,00",11,0,0,"34,00",Tutti i test passano. Raggruppamento chiaro; puoi salvare Country.ToUpper() invece di ripeterlo tre volte.
+24,TEGON MOIRA,F,7,"20,13",12,0,0,"32,13","Fallisce il caso con stringhe vuote: le scarti, mentre la funzione deve contarle. Il resto del conteggio è ordinato."

@@ -1,0 +1,30 @@
+#,Cognome Nome,Traccia,# test passati,"correttezza
+(23 punti)","qualità codice
+(12 punti)","malus nome funzione
+(-0.5 punti)","malus piccoli errori
+(-1 punto)","TOTALE ESERCIZIO 2
+(35 punti)",commento
+1,AKI KOMI SYLVAIN,A,0,"0,00",0,0,0,"0,00","Non compila: tipo restituito incoerente, ciclo vuoto e return incompleto. Non viene calcolato alcun indice."
+2,BON DANIEL,B,10,"20,91",7,0,0,"27,91","Fallisce quando il picco ha lo stesso valore della prima misura: escludi per valore, non per posizione. Nome preweus_element poco chiaro."
+3,CALÒ CAMILLA,C,4,"11,50",8,0,0,"19,50",Con più ID rimane solo l’ultimo: assegni una nuova lista a ogni giro invece di aggiungere elementi. Infatti alcuni test falliscono.
+4,CECHET DEVIS,D,8,"23,00",12,0,0,"35,00","Tutti i test passano, anche con indici e valori di parità diversa. Accumulo semplice e ordinato."
+5,CHAKICH MOHAMAD,E,0,"0,00",1,0,0,"1,00",Non compila: due dichiarazioni scollegate e ciclo senza corpo operativo. Test non eseguiti.
+6,CILUFFO ALEX,G,,"0,00",5,0,0,"5,00",Esame orale
+7,DE MARCHI NICOLA MARIO,A,10,"23,00",12,0,0,"35,00","Tutti i test passano, anche con errori all’inizio, alla fine e in posizioni irregolari. Ricerca chiara."
+8,EPIE DIMITRI EWANG,B,7,"14,64",5,0,-1,"18,64",Corretta solo la stampa non compilabile. La guardia iniziale restituisce sempre false: falliscono tutti i casi con un picco. Flag superfluo.
+9,FRANZONI GABRIELE,C,0,"0,00",6,0,0,"6,00",Non compila: restituisci stringhe o interi al posto di una lista. Il return nel ciclo considera solo il primo ID.
+10,GRATTONI GABRIELE,D,8,"23,00",11,0,0,"34,00",Tutti i test passano. Accumulo semplice; i % 2 != 0 sarebbe più immediato della negazione.
+11,GRIZZO ROSSANA,E,8,"23,00",12,0,0,"35,00","Tutti i test passano, anche con duplicati e stringhe vuote. Ciclo inverso essenziale."
+12,LACCHIN FILIPPO,F,0,"0,00",3,0,0,"3,00",Non compila: confronti e assegnazioni alla lista sono confusi. Usi i valori come indici e ritorni già al primo giro; test non eseguiti.
+13,MANIAS LUCA,A,7,"16,10",9,0,-1,"24,10","Corretta la sintassi del for e Count. I test con più errori falliscono: restituisci il primo indice, non l’ultimo."
+14,MASTRO CLAUDIO,B,7,"14,64",8,0,0,"22,64",Falliscono picchi nell’ultima coppia e su liste di due elementi; inoltre accetti un salto di 50 ms. Limite del ciclo e confronto da rivedere.
+15,MEHNI NOUFAL,C,0,"0,00",4,0,0,"4,00","Non compila: confondi dimensione, elemento e lista restituita. Il return nel ciclo interromperebbe subito l’elaborazione."
+16,NARDER ALBERTO,D,0,"0,00",2,0,0,"2,00",Non compila: indice e accumulatore non sono definiti e manca la funzione. Il ciclo resta un abbozzo.
+17,NERI LEONARDO,E,8,"23,00",12,0,0,"35,00",Tutti i test passano. Scansione inversa semplice e costruzione chiara della lista.
+18,NOGARÈ LEONARDO,F,11,"23,00",12,0,0,"35,00","Tutti i test passano, anche sulle ultime coppie e sui valori uguali. Guardia e scansione ben organizzate."
+19,PARO GIOVANNI,A,5,"11,50",6,0,0,"17,50",I test rilevano che position += 2 conta gli errori invece di salvarne l’indice. Il controllo Count < 0 non può verificarsi.
+20,PINATO EDDY,B,0,"0,00",5,0,0,"5,00",Non compila: firma separata dal corpo e indice non dichiarato. Limite fisso e accesso i+1 rischiano di uscire dalla lista; manca il return.
+21,SANTONI CHIARA,C,0,"0,00",4,0,0,"4,00","Non compila: firma incompatibile, variabili duplicate e ritorni di tipo errato. Non costruisci la lista degli ID; test non eseguiti."
+22,SOLONYSHYN MAKSYM,D,8,"23,00",12,0,0,"35,00","Tutti i test passano. Scansione diretta dei soli indici dispari, senza passaggi inutili."
+23,SPINA MATTEO,E,8,"23,00",12,0,0,"35,00",Tutti i test passano. Ciclo inverso essenziale e nomi chiari.
+24,TEGON MOIRA,F,6,"12,55",11,0,0,"23,55",Falliscono uguaglianze e cali nell’ultima coppia: salti l’ultimo confronto e controlli < invece di <=. Ciclo comprensibile.
